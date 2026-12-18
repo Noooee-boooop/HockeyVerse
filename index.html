@@ -4,33 +4,82 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HockeyVerse | Mis OCs</title>
+  <title>HockeyVerse | Characters</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <header>
+  <header class="hero">
     <h1>HockeyVerse</h1>
-    <p>Un pequeño universo de personajes.</p>
+    <p>My little universe of characters.</p>
   </header>
 
-  <main>
-    <h2>Mis personajes</h2>
+  <main class="catalog">
+
+    <div class="section-heading">
+      <span>◆</span>
+      <h2>Mis personajes</h2>
+      <span>CHARACTER ARCHIVE</span>
+    </div>
 
     <section class="character-grid">
-      <article class="card">
-        <div class="portrait">✦</div>
-        <h3>Nombre del OC</h3>
-        <p>Una pequeña descripción de tu personaje.</p>
-        <button onclick="showMessage()">Ver personaje</button>
+
+      <!-- PERSONAJE 1 -->
+      <article class="character-card" style="--accent: #7774a8">
+
+        <div class="portrait-slot">
+          <span>IMAGE PLACEHOLDER</span>
+        </div>
+
+        <div class="character-info">
+          <span class="character-number">NO. 001</span>
+          <h3>Nombre del personaje</h3>
+          <p>Escribí aquí una pequeña descripción.</p>
+          <span class="character-tag">CHARACTER</span>
+        </div>
+
       </article>
+
+      <!-- PERSONAJE 2 -->
+      <article class="character-card" style="--accent: #9974a8">
+
+        <div class="portrait-slot">
+          <span>IMAGE PLACEHOLDER</span>
+        </div>
+
+        <div class="character-info">
+          <span class="character-number">NO. 002</span>
+          <h3>Nombre del personaje</h3>
+          <p>Escribí aquí una pequeña descripción.</p>
+          <span class="character-tag">CHARACTER</span>
+        </div>
+
+      </article>
+
+      <!-- PERSONAJE 3 -->
+      <article class="character-card" style="--accent: #a86d91">
+
+        <div class="portrait-slot">
+          <span>IMAGE PLACEHOLDER</span>
+        </div>
+
+        <div class="character-info">
+          <span class="character-number">NO. 003</span>
+          <h3>Nombre del personaje</h3>
+          <p>Escribí aquí una pequeña descripción.</p>
+          <span class="character-tag">CHARACTER</span>
+        </div>
+
+      </article>
+
     </section>
+
   </main>
 
   <footer>
-    <p>© 2026 HockeyVerse</p>
+    © 2026 HockeyVerse
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>
