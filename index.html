@@ -1,40 +1,42 @@
-
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>HockeyVerse</title>
   <link rel="stylesheet" href="style.css">
 </head>
+<body>
 
+  <header class="cabecera">
+    <h1 class="logo">HockeyVerse</h1>
+  </header>
 
-  <main>
+  <main class="catalogo">
 
-    <h2>Mis personajes</h2>
+    <!-- TARJETA 1 · cambiá el color con --acento -->
+    <a class="tarjeta" href="oc-001.html" style="--acento: #4da3ff;" aria-label="Personaje 001">
+      <div class="marco">
+        <img src="images/oc-001.png" alt="Personaje 001">
+      </div>
+    </a>
 
-    <section class="character-gallery">
+    <!-- TARJETA 2 -->
+    <a class="tarjeta" href="oc-002.html" style="--acento: #ff6b8b;" aria-label="Personaje 002">
+      <div class="marco">
+        <img src="images/oc-002.png" alt="Personaje 002">
+      </div>
+    </a>
 
-      <a href="oc-001.html" class="character-card">
-        <div class="character-image"></div>
-      </a>
-
-      <a href="oc-002.html" class="character-card">
-        <div class="character-image"></div>
-      </a>
-
-      <a href="oc-003.html" class="character-card">
-        <div class="character-image"></div>
-      </a>
-
-    </section>
+    <!-- TARJETA 3 -->
+    <a class="tarjeta" href="oc-003.html" style="--acento: #7ee081;" aria-label="Personaje 003">
+      <div class="marco">
+        <img src="images/oc-003.png" alt="Personaje 003">
+      </div>
+    </a>
 
   </main>
 
-  <footer>
-    © 2026 HockeyVerse
-  </footer>
-
+  <script src="script.js"></script>
 </body>
 </html>
