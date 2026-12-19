@@ -22,9 +22,11 @@ body {
 }
 
 /* ===== CABECERA ===== */
+/* El padding es el espacio de arriba / costados / abajo del título.
+   Para agrandarla más, subí los números (ej: 72px 16px 56px). */
 .cabecera {
   text-align: center;
-  padding: 32px 16px 8px;
+  padding: 56px 16px 40px;
 }
 
 .logo {
