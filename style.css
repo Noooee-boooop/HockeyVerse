@@ -212,6 +212,7 @@ body {
   text-decoration: underline;
 }
 
+/* Tarjeta grande del personaje (sin borde de color) */
 .perfil-contenido {
   display: grid;
   grid-template-columns: 1fr;
@@ -219,7 +220,6 @@ body {
   background: var(--fondo-tarjeta);
   border-radius: 20px;
   padding: 16px;
-  border: 2px solid var(--acento);
 }
 
 .perfil .marco {
@@ -235,6 +235,7 @@ body {
 .perfil-nombre {
   font-size: 2rem;
   line-height: 1.2;
+  margin-bottom: 16px;
 }
 
 .perfil-rol {
@@ -243,6 +244,7 @@ body {
   margin-bottom: 16px;
 }
 
+/* Datos simples (los usan oc-002 y oc-003) */
 .datos {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -274,6 +276,41 @@ body {
 
 .perfil p {
   color: var(--texto-suave);
+}
+
+/* ===== CUADROS DE INFORMACIÓN (Información / Información deportiva) ===== */
+.info-columnas {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.info-bloque {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.info-bloque h2 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.info-lista {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+
+.info-lista li {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+.info-lista strong {
+  color: var(--texto);
+  font-weight: 600;
 }
 
 /* ===== PÁGINA DE LIGA ===== */
@@ -331,5 +368,9 @@ body {
     grid-template-columns: 320px 1fr;
     padding: 24px;
     gap: 32px;
+  }
+
+  .info-columnas {
+    grid-template-columns: 1fr 1fr;
   }
 }
