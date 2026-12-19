@@ -14,26 +14,67 @@
 
   <main class="catalogo">
 
-    <!-- TARJETA 1 · cambiá el color con --acento -->
-    <a class="tarjeta" href="oc-001.html" style="--acento: #4da3ff;" aria-label="Personaje 001">
-      <div class="marco">
-        <img src="images/oc-001.png" alt="Personaje 001">
-      </div>
-    </a>
+    <!-- ===================== LIGA 1 ===================== -->
+    <!-- Para cambiar el nombre de la liga, editá el texto del h2 (y el de liga-finlandesa.html) -->
+    <section class="liga" style="--acento: #4da3ff;">
+      <h2 class="liga-titulo">Personajes de la liga Finlandesa</h2>
 
-    <!-- TARJETA 2 -->
-    <a class="tarjeta" href="oc-002.html" style="--acento: #ff6b8b;" aria-label="Personaje 002">
-      <div class="marco">
-        <img src="images/oc-002.png" alt="Personaje 002">
-      </div>
-    </a>
+      <!-- Banner clicable: imagen en images/liga-finlandesa.png -->
+      <a class="banner-liga" href="liga-finlandesa.html" aria-label="Liga Finlandesa">
+        <div class="marco-banner">
+          <img src="images/liga-finlandesa.png" alt="Liga Finlandesa">
+        </div>
+      </a>
 
-    <!-- TARJETA 3 -->
-    <a class="tarjeta" href="oc-003.html" style="--acento: #7ee081;" aria-label="Personaje 003">
-      <div class="marco">
-        <img src="images/oc-003.png" alt="Personaje 003">
+      <div class="fila-personajes">
+
+        <!-- PERSONAJE 1 -->
+        <div class="personaje" style="--acento: #4da3ff;">
+          <a class="tarjeta" href="oc-001.html" aria-label="Personaje 001">
+            <div class="marco">
+              <img src="images/oc-001.png" alt="Personaje 001">
+            </div>
+          </a>
+          <a class="boton-ver" href="oc-001.html">Ver personaje</a>
+        </div>
+
+        <!-- PERSONAJE 2 -->
+        <div class="personaje" style="--acento: #ff6b8b;">
+          <a class="tarjeta" href="oc-002.html" aria-label="Personaje 002">
+            <div class="marco">
+              <img src="images/oc-002.png" alt="Personaje 002">
+            </div>
+          </a>
+          <a class="boton-ver" href="oc-002.html">Ver personaje</a>
+        </div>
+
+        <!-- PERSONAJE 3 -->
+        <div class="personaje" style="--acento: #7ee081;">
+          <a class="tarjeta" href="oc-003.html" aria-label="Personaje 003">
+            <div class="marco">
+              <img src="images/oc-003.png" alt="Personaje 003">
+            </div>
+          </a>
+          <a class="boton-ver" href="oc-003.html">Ver personaje</a>
+        </div>
+
       </div>
-    </a>
+    </section>
+
+    <!-- ===================== LIGA 2 ===================== -->
+    <section class="liga" style="--acento: #b78cff;">
+      <h2 class="liga-titulo">Personajes de la liga Canadiense</h2>
+
+      <a class="banner-liga" href="liga-canadiense.html" aria-label="Liga Canadiense">
+        <div class="marco-banner">
+          <img src="images/liga-canadiense.png" alt="Liga Canadiense">
+        </div>
+      </a>
+
+      <div class="fila-personajes">
+        <!-- Todavía sin personajes -->
+      </div>
+    </section>
 
   </main>
 
