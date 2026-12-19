@@ -28,32 +28,36 @@ body {
   margin: 0;
 }
 
-/* MAIN */
+/* CATALOG */
 
 main {
+  width: 100%;
   max-width: 1250px;
-  margin: auto;
+  margin: 0 auto;
   padding: 40px 25px;
 }
 
 main h2 {
-  margin-bottom: 25px;
+  margin: 0 0 25px;
 }
 
-/* CHARACTER GALLERY */
+/* GALLERY */
 
 .character-gallery {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
+  width: 100%;
 }
 
-/* CHARACTER CARDS */
+/* CARDS */
 
 .character-card {
   display: block;
-  background: #29232f;
+  width: 100%;
+  min-width: 0;
   padding: 10px;
+  background: #29232f;
   border: 1px solid #494052;
   border-radius: 17px;
   overflow: hidden;
@@ -67,16 +71,17 @@ main h2 {
   border-color: #a98bc5;
 }
 
-/* IMAGE SPACE */
+/* IMAGE PLACEHOLDER */
 
 .character-image {
+  display: block;
   width: 100%;
   aspect-ratio: 3 / 4;
-  background: #44344f;
-  border-radius: 11px;
+  background-color: #44344f;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  border-radius: 11px;
 }
 
 /* FOOTER */
@@ -102,14 +107,19 @@ footer {
 
   .character-gallery {
     display: flex;
-    overflow-x: auto;
+    flex-direction: row;
     gap: 14px;
-    padding-bottom: 15px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    width: 100%;
+    padding: 5px 2px 15px;
     scroll-snap-type: x mandatory;
   }
 
   .character-card {
     flex: 0 0 78%;
+    width: 78%;
+    min-width: 78%;
     scroll-snap-align: center;
   }
 
