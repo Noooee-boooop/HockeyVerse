@@ -1,176 +1,40 @@
-* {
-  box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personaje 002 | HockeyVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-:root {
-  --background: #15141a;
-  --surface: #24212c;
-  --text: #eee8f2;
-  --muted: #aaa0b2;
-}
+  <main class="perfil" style="--acento: #ff6b8b;">
+    <a class="volver" href="index.html">← Volver al catálogo</a>
 
-body {
-  margin: 0;
-  background: var(--background);
-  color: var(--text);
-  font-family: Georgia, serif;
-}
+    <article class="perfil-contenido">
 
-/* HEADER */
+      <div class="marco">
+        <img src="images/oc-002.png" alt="Personaje 002">
+      </div>
 
-.hero {
-  background: #292035;
-  text-align: center;
-  padding: 65px 20px;
-  border-bottom: 1px solid #44364f;
-}
+      <div class="perfil-info">
+        <h1 class="perfil-nombre">Nombre del personaje</h1>
+        <p class="perfil-rol">Posición · Equipo</p>
 
-.hero h1 {
-  font-size: 3rem;
-  margin: 0 0 12px;
-}
+        <dl class="datos">
+          <div><dt>Edad</dt><dd>—</dd></div>
+          <div><dt>Altura</dt><dd>—</dd></div>
+          <div><dt>Número</dt><dd>—</dd></div>
+          <div><dt>Cumpleaños</dt><dd>—</dd></div>
+        </dl>
 
-.hero p {
-  color: #c5b8ce;
-  margin: 0;
-}
+        <h2>Descripción</h2>
+        <p>Escribí acá la descripción de tu personaje.</p>
+      </div>
 
-/* CATALOG */
+    </article>
+  </main>
 
-.catalog {
-  max-width: 1250px;
-  margin: auto;
-  padding: 45px 25px;
-}
-
-.section-heading {
-  margin-bottom: 25px;
-}
-
-.section-heading h2 {
-  display: inline-block;
-  margin: 8px 12px;
-  font-size: 1.7rem;
-}
-
-.section-heading > span:last-child {
-  display: block;
-  color: var(--muted);
-  font-size: 10px;
-  letter-spacing: 3px;
-  margin-top: 12px;
-}
-
-/* THREE CARDS */
-
-.character-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.character-card {
-  background: var(--surface);
-  border: 1px solid #494052;
-  border-radius: 17px;
-  padding: 12px;
-  overflow: hidden;
-  transition: transform 0.25s ease,
-              border-color 0.25s ease;
-}
-
-.character-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--accent);
-}
-
-/* EMPTY IMAGE AREA */
-
-.portrait-slot {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  background: var(--accent);
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  border: 1px solid #ffffff18;
-}
-
-.portrait-slot span {
-  color: #ffffff80;
-  font-size: 10px;
-  letter-spacing: 2px;
-}
-
-/* CHARACTER INFO */
-
-.character-info {
-  text-align: center;
-  padding: 18px 8px 12px;
-}
-
-.character-number {
-  font-size: 10px;
-  letter-spacing: 2px;
-  color: var(--accent);
-}
-
-.character-info h3 {
-  font-size: 19px;
-  margin: 12px 0;
-}
-
-.character-info p {
-  font-size: 13px;
-  line-height: 1.6;
-  color: #bcb2c5;
-}
-
-.character-tag {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 6px 13px;
-  border: 1px solid var(--accent);
-  border-radius: 5px;
-  color: var(--text);
-  font-size: 9px;
-  letter-spacing: 2px;
-}
-
-/* FOOTER */
-
-footer {
-  text-align: center;
-  padding: 35px 15px;
-  color: #89818e;
-  font-size: 13px;
-}
-
-/* MOBILE */
-
-@media (max-width: 650px) {
-
-  .hero h1 {
-    font-size: 2.3rem;
-  }
-
-  .catalog {
-    padding: 30px 16px;
-  }
-
-  .character-grid {
-    display: flex;
-    overflow-x: auto;
-    gap: 14px;
-    padding-bottom: 15px;
-    scroll-snap-type: x mandatory;
-  }
-
-  .character-card {
-    flex: 0 0 82%;
-    scroll-snap-align: center;
-  }
-
-}
+  <script src="script.js"></script>
+</body>
+</html>
